@@ -1,0 +1,19 @@
+version: '3'
+services:
+  frontend:
+    container_name: sysrisk-fe-2
+    build:
+      context: .
+      target: development
+    image: sysrisk-fe-2
+    init: true
+    ports:
+      - '3000:3000'
+    networks:
+      - sysrisk-network-refactor
+    environment:
+      NODE_ENV: development
+    expose:
+      - '3000'
+networks:
+  sysrisk-network-refactor:

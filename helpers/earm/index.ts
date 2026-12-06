@@ -1,0 +1,1 @@
+export { getHeatmapBoxColor } from './heatmap';
